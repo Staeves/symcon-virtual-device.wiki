@@ -1,0 +1,3 @@
+Many virtual devices have settings that should contain a common value for all of them. Therefore, It is recommended to create a Virtual Device Settings instance. This instance exists purely for configuration purposes. Settings done for the Virtual Device Settings instance will be used by all virtual devices, if their `Use VirtualDeviceSettings` setting is activated.
+
+Note, that you can only have one VirtualDeviceSettings instance. Creating a second one will result in an error. The instance will be located in the object tree under `Configurator Instances`.
