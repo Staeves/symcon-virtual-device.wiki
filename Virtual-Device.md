@@ -81,3 +81,6 @@ The following table shows these additional settings depending on the front end.
 | Volant | used | yes || yes | yes | yes | yes |
 | Wäscheständer |
 | Nebler |
+
+## Back end
+Currently there is no list of officially supported devices and which back end to use for them. Always try the most specific back end first; if you experience problems try a more generic one. If no back end achieves satisfactory results for your device feel free to create a pull request to add one.
